@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo.png" alt="BioKBQA" height="100" border="0" /></p>
+<p align="center"><img src="https://github.com/bioinformatics-ua/BioKBQA/blob/master/images/logo.png" alt="BioKBQA" height="100" border="0" /></p>
 
 <p align="center"><b>BioKBQA - Biomedical Knowledge Base Question Answering</b></p>
 
