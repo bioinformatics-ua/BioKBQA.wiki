@@ -26,3 +26,7 @@ GET /api/v1/sparqler/{dataset}/nl?query={query}&inference={inference}&rules={rul
 Content-Type: application/json
 ```
 
+### Issues
+Please let us know if there are any
+[issues](https://github.com/bioinformatics-ua/BioKBQA/issues).
+
